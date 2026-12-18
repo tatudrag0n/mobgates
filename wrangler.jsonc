@@ -1,1 +1,2 @@
-{"assets":{"directory":"."},"compatibility_date":"2025-09-01","name":"mobgates","routes":[{"custom_domain":true,"pattern":"mobgates.mct-official.com"}],"workers_dev":true}
+{"assets":{"directory":"."},"compatibility_date":"2025-09-01","name":"mobgates",
+  "preview_urls": false,"routes":[{"custom_domain":true,"pattern":"mobgates.mct-official.com"}],"workers_dev": false}
